@@ -1,0 +1,28 @@
+# Hand Air Writing Recognition – Dependencies
+# Python 3.9+ required (tested on Python 3.14)
+#
+# Install all at once:
+#   pip install -r requirements.txt
+#
+# For model training (first run only):
+#   pip install torch torchvision
+#
+# NOTE: tensorflow is NOT supported on Python 3.14.
+#       This project uses onnxruntime for inference instead.
+
+# Core vision & drawing
+opencv-python>=4.8.0
+mediapipe>=0.10.9
+
+# Numerical computing
+numpy>=1.24.0
+
+# ONNX inference runtime (Python 3.14 compatible)
+onnxruntime>=1.17.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Optional: for first-run CNN training (PyTorch → ONNX export)
+# torch>=2.0.0
+# torchvision>=0.15.0

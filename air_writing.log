@@ -1,0 +1,161 @@
+2026-07-18 19:48:19,812 [INFO] recognizer: No ONNX model found – training …
+2026-07-18 19:57:41,783 [ERROR] AirWriting: Cannot read from webcam – exiting.
+2026-07-18 20:07:55,290 [INFO] recognizer: No ONNX model found – training …
+2026-07-18 20:18:02,922 [ERROR] AirWriting: Cannot read from webcam – exiting.
+2026-07-18 20:24:26,012 [INFO] recognizer: No ONNX model found – training …
+2026-07-18 20:24:31,921 [ERROR] recognizer: Training/export failed: 'charmap' codec can't encode character '\u2192' in position 42: character maps to <undefined>
+2026-07-18 20:24:37,522 [INFO] AirWriting: Camera opened: index=0 backend=MSMF
+2026-07-18 20:24:49,183 [WARNING] AirWriting: Camera warm-up: no valid frame after 40 attempts.
+2026-07-18 20:24:49,184 [ERROR] AirWriting: Webcam opened but returned no valid frames – exiting.
+2026-07-18 20:27:06,338 [INFO] recognizer: No ONNX model found - training ...
+2026-07-18 20:43:12,139 [INFO] AirWriting: Camera opened: index=0 backend=DSHOW
+2026-07-18 20:43:13,152 [INFO] AirWriting: Camera warm-up done after 1 attempt(s).
+2026-07-18 20:43:13,901 [INFO] AirWriting: Camera warmed up at 640 x 480
+2026-07-21 19:00:20,656 [INFO] recognizer: No ONNX model found - training ...
+2026-07-21 19:01:21,316 [INFO] recognizer: No ONNX model found - training ...
+2026-07-21 19:03:10,532 [INFO] recognizer: No ONNX model found - training ...
+2026-07-21 19:07:50,622 [INFO] recognizer: No ONNX model found - training ...
+2026-07-21 19:12:19,819 [INFO] onnx_ir.passes.common.unused_removal: No unused functions to remove
+2026-07-21 19:12:19,821 [WARNING] onnxscript.version_converter: The model version conversion is not supported by the onnxscript version converter and fallback is enabled. The model will be converted using the onnx C API (target version: 11).
+2026-07-21 19:12:19,889 [WARNING] onnxscript.version_converter: Failed to convert the model to the target version 11 using the ONNX C API. The model was not modified
+Traceback (most recent call last):
+  File "C:\Users\Ratnakar Patra\AppData\Local\Programs\Python\Python314\Lib\site-packages\onnxscript\version_converter\__init__.py", line 137, in call
+    converted_proto = _c_api_utils.call_onnx_api(
+        func=_partial_convert_version, model=model
+    )
+  File "C:\Users\Ratnakar Patra\AppData\Local\Programs\Python\Python314\Lib\site-packages\onnxscript\version_converter\_c_api_utils.py", line 65, in call_onnx_api
+    result = func(proto)
+  File "C:\Users\Ratnakar Patra\AppData\Local\Programs\Python\Python314\Lib\site-packages\onnxscript\version_converter\__init__.py", line 132, in _partial_convert_version
+    return onnx.version_converter.convert_version(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        proto, target_version=self.target_version
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Ratnakar Patra\AppData\Local\Programs\Python\Python314\Lib\site-packages\onnx\version_converter.py", line 39, in convert_version
+    converted_model_str = C.convert_version(model_str, target_version)
+RuntimeError: D:\a\onnx\onnx\onnx/version_converter/BaseConverter.h:67: adapter_lookup: Assertion `false` failed: No Adapter From Version $16 for Identity
+2026-07-21 19:12:19,904 [INFO] onnx_ir.passes.common.unused_removal: Removed 20 unused nodes
+2026-07-21 19:12:19,905 [INFO] onnx_ir.passes.common.unused_removal: No unused functions to remove
+2026-07-21 19:12:19,906 [INFO] onnxscript.optimizer._constant_folding: Skipping constant folding for node 'node_Shape_0' because it is graph input to preserve graph signature
+2026-07-21 19:12:19,912 [INFO] onnxscript.optimizer._constant_folding: Skipping constant folding for node 'node_conv2d' because it is graph input to preserve graph signature
+2026-07-21 19:12:19,935 [INFO] onnx_ir.passes.common.unused_removal: Removed 6 unused nodes
+2026-07-21 19:12:19,943 [INFO] onnxscript.rewriter: Applied 1 of general pattern rewrite rules.
+2026-07-21 19:12:19,945 [INFO] onnx_ir.passes.common.unused_removal: No unused functions to remove
+2026-07-21 19:12:19,946 [INFO] onnxscript.optimizer._constant_folding: Skipping constant folding for node 'node_Shape_0' because it is graph input to preserve graph signature
+2026-07-21 19:12:19,946 [INFO] onnxscript.optimizer._constant_folding: Skipping constant folding for node 'node_conv2d' because it is graph input to preserve graph signature
+2026-07-21 19:12:19,962 [INFO] onnx_ir.passes.common.unused_removal: Removed 1 unused nodes
+2026-07-21 19:12:19,965 [INFO] onnx_ir.passes.common.unused_removal: No unused functions to remove
+2026-07-21 19:12:20,275 [INFO] recognizer: ONNX session ready. Input: ['batch', 1, 28, 28]
+2026-07-21 19:12:21,369 [INFO] AirWriting: Camera opened: index=0 backend=DSHOW
+2026-07-21 19:12:22,027 [INFO] AirWriting: Camera warm-up done after 1 attempt(s).
+2026-07-21 19:12:22,891 [INFO] AirWriting: Camera warmed up at 640 x 480
+2026-07-21 19:13:04,903 [INFO] recognizer: Loading ONNX model from c:\Users\Ratnakar Patra\OneDrive\Desktop\Hand Air W.R\model\mnist_cnn.onnx
+2026-07-21 19:13:05,086 [INFO] recognizer: ONNX session ready. Input: ['batch', 1, 28, 28]
+2026-07-21 19:13:05,982 [INFO] AirWriting: Camera opened: index=0 backend=DSHOW
+2026-07-21 19:13:06,642 [INFO] AirWriting: Camera warm-up done after 1 attempt(s).
+2026-07-21 19:13:07,391 [INFO] AirWriting: Camera warmed up at 640 x 480
+2026-07-21 19:16:16,216 [INFO] recognizer: ONNX session ready. Input: ['batch', 1, 28, 28]
+2026-07-21 19:16:16,878 [INFO] AirWriting: Camera opened: index=0 backend=DSHOW
+2026-07-21 19:16:17,553 [INFO] AirWriting: Camera warm-up done after 1 attempt(s).
+2026-07-21 19:16:18,169 [INFO] AirWriting: Camera warmed up at 640 x 480
+2026-07-21 19:18:10,621 [INFO] recognizer: Loading ONNX model from C:\Users\Ratnakar Patra\OneDrive\Desktop\Hand Air W.R\model\mnist_cnn.onnx
+2026-07-21 19:18:10,688 [INFO] recognizer: ONNX session ready. Input: ['batch', 1, 28, 28]
+2026-07-21 19:18:11,192 [INFO] AirWriting: Camera opened: index=0 backend=DSHOW
+2026-07-21 19:18:11,904 [INFO] AirWriting: Camera warm-up done after 1 attempt(s).
+2026-07-21 19:18:12,434 [INFO] AirWriting: Camera warmed up at 640 x 480
+2026-07-21 19:18:14,696 [INFO] gesture: Hand landmarker model downloaded to C:\Users\Ratnakar Patra\OneDrive\Desktop\Hand Air W.R\model\hand_landmarker.task
+2026-07-21 19:18:15,812 [INFO] gesture: HandGestureDetector ready (Tasks API, max_hands=1, det=0.75, track=0.75)
+2026-07-21 19:18:15,813 [INFO] AirWriting: Main loop started. Press Q / ESC to quit.
+2026-07-21 19:20:40,173 [INFO] gesture: HandGestureDetector closed.
+2026-07-23 18:49:26,234 [INFO] recognizer: Loading ONNX model from C:\Users\Ratnakar Patra\OneDrive\Desktop\Hand Air W.R\model\mnist_cnn.onnx
+2026-07-23 18:49:26,343 [INFO] recognizer: ONNX session ready. Input: ['batch', 1, 28, 28]
+2026-07-23 18:49:27,016 [INFO] AirWriting: Camera opened: index=0 backend=DSHOW
+2026-07-23 18:49:28,018 [INFO] AirWriting: Camera warm-up done after 1 attempt(s).
+2026-07-23 18:49:38,392 [INFO] AirWriting: Canvas/frame size set to 640 x 480
+2026-07-23 18:49:38,509 [INFO] gesture: HandGestureDetector ready (Tasks API, max_hands=1, det=0.75, track=0.75)
+2026-07-23 18:49:38,510 [INFO] AirWriting: Main loop started. Press Q / ESC to quit.
+2026-07-23 19:17:14,089 [INFO] AirWriting: Canvas cleared.
+2026-07-23 19:17:15,140 [INFO] AirWriting: Canvas cleared.
+2026-07-23 19:17:17,273 [INFO] gesture: HandGestureDetector closed.
+2026-07-23 19:17:17,301 [INFO] AirWriting: App exited cleanly.
+2026-07-23 19:17:17,303 [INFO] gesture: HandGestureDetector closed.
+2026-07-23 19:17:54,039 [INFO] recognizer: Loading ONNX model from c:\Users\Ratnakar Patra\OneDrive\Desktop\Hand Air W.R\model\mnist_cnn.onnx
+2026-07-23 19:17:54,120 [INFO] recognizer: ONNX session ready. Input: ['batch', 1, 28, 28]
+2026-07-23 19:17:54,821 [INFO] AirWriting: Camera opened: index=0 backend=DSHOW
+2026-07-23 19:17:55,531 [INFO] AirWriting: Camera warm-up done after 1 attempt(s).
+2026-07-23 19:17:56,860 [INFO] AirWriting: Canvas/frame size set to 1280 x 720
+2026-07-23 19:17:56,931 [INFO] gesture: HandGestureDetector ready (Tasks API, max_hands=1, det=0.75, track=0.75)
+2026-07-23 19:17:56,932 [INFO] AirWriting: Main loop started. Press Q / ESC to quit.
+2026-07-23 19:18:29,588 [INFO] AirWriting: Canvas cleared.
+2026-07-23 19:18:42,239 [INFO] AirWriting: Recognized '4'  confidence=99.97%
+2026-07-23 19:18:47,653 [INFO] AirWriting: Canvas cleared.
+2026-07-23 19:19:42,707 [INFO] AirWriting: Canvas cleared.
+2026-07-23 19:19:46,773 [INFO] AirWriting: Canvas cleared.
+2026-07-23 19:19:48,915 [INFO] AirWriting: Canvas cleared.
+2026-07-23 19:19:53,079 [INFO] AirWriting: Recognized '5'  confidence=95.16%
+2026-07-23 19:20:14,676 [INFO] AirWriting: Canvas cleared.
+2026-07-23 19:20:36,164 [INFO] AirWriting: Recognized '2'  confidence=74.60%
+2026-07-23 19:20:59,045 [INFO] AirWriting: Canvas cleared.
+2026-07-23 19:21:06,101 [INFO] AirWriting: Canvas cleared.
+2026-07-23 19:21:28,341 [INFO] AirWriting: Recognized '9'  confidence=69.44%
+2026-07-23 20:31:08,830 [INFO] recognizer: Loading ONNX model from c:\Users\Ratnakar Patra\OneDrive\Desktop\Hand Air W.R\model\mnist_cnn.onnx
+2026-07-23 20:31:09,077 [INFO] recognizer: ONNX session ready. Input: ['batch', 1, 28, 28]
+2026-07-23 20:31:09,701 [INFO] AirWriting: Camera opened: index=0 backend=DSHOW
+2026-07-23 20:31:10,702 [INFO] AirWriting: Camera warm-up done after 1 attempt(s).
+2026-07-23 20:31:20,985 [INFO] AirWriting: Canvas/frame size set to 640 x 480
+2026-07-23 20:31:21,064 [INFO] gesture: HandGestureDetector ready (Tasks API, max_hands=1, det=0.75, track=0.75)
+2026-07-23 20:31:21,066 [INFO] AirWriting: Main loop started. Press Q / ESC to quit.
+2026-07-23 21:14:04,584 [INFO] recognizer: Loading ONNX model from c:\Users\Ratnakar Patra\OneDrive\Desktop\Hand Air W.R\model\mnist_cnn.onnx
+2026-07-23 21:14:04,924 [INFO] recognizer: ONNX session ready. Input: ['batch', 1, 28, 28]
+2026-07-23 21:14:06,483 [INFO] AirWriting: Camera opened: index=0 backend=DSHOW
+2026-07-23 21:14:07,146 [INFO] AirWriting: Camera warm-up done after 1 attempt(s).
+2026-07-23 21:14:08,881 [INFO] AirWriting: Canvas/frame size set to 1280 x 720
+2026-07-23 21:14:10,041 [INFO] gesture: HandGestureDetector ready (Tasks API, max_hands=1, det=0.75, track=0.75)
+2026-07-23 21:14:10,060 [INFO] AirWriting: Main loop started. Press Q / ESC to quit.
+2026-07-23 21:14:24,207 [INFO] AirWriting: Canvas cleared.
+2026-07-23 21:15:08,693 [INFO] AirWriting: Canvas cleared.
+2026-07-23 21:15:28,901 [INFO] AirWriting: Canvas cleared.
+2026-07-23 21:15:44,473 [INFO] AirWriting: Canvas cleared.
+2026-07-23 21:16:08,888 [INFO] AirWriting: Canvas cleared.
+2026-07-23 21:16:33,794 [INFO] AirWriting: Canvas cleared.
+2026-07-23 21:16:39,960 [INFO] AirWriting: Canvas cleared.
+2026-07-23 21:16:46,518 [INFO] AirWriting: Canvas cleared.
+2026-07-23 21:17:04,899 [INFO] AirWriting: Canvas cleared.
+2026-07-23 21:17:15,774 [INFO] AirWriting: Canvas cleared.
+2026-07-23 21:17:50,530 [INFO] AirWriting: Canvas cleared.
+2026-07-23 21:18:02,508 [INFO] AirWriting: Recognized '7'  confidence=54.45%
+2026-07-23 21:19:10,063 [INFO] AirWriting: Recognized '8'  confidence=53.43%
+2026-07-23 21:46:09,499 [INFO] recognizer: Loading ONNX model from c:\Users\Ratnakar Patra\OneDrive\Desktop\Hand Air W.R\model\mnist_cnn.onnx
+2026-07-23 21:46:09,918 [INFO] recognizer: ONNX session ready. Input: ['batch', 1, 28, 28]
+2026-07-23 21:46:11,353 [INFO] AirWriting: Camera opened: index=0 backend=DSHOW
+2026-07-23 21:46:12,369 [INFO] AirWriting: Camera warm-up done after 1 attempt(s).
+2026-07-23 21:46:23,026 [INFO] AirWriting: Canvas/frame size set to 640 x 480
+2026-07-23 21:46:23,206 [INFO] gesture: HandGestureDetector ready (Tasks API, max_hands=1, det=0.75, track=0.75)
+2026-07-23 21:46:23,209 [INFO] AirWriting: Main loop started. Press Q / ESC to quit.
+2026-07-23 22:15:17,966 [INFO] gesture: HandGestureDetector closed.
+2026-07-23 22:15:18,032 [INFO] AirWriting: App exited cleanly.
+2026-07-23 22:15:18,043 [INFO] gesture: HandGestureDetector closed.
+2026-07-23 22:15:44,575 [INFO] recognizer: Loading ONNX model from c:\Users\Ratnakar Patra\OneDrive\Desktop\Hand Air W.R\model\mnist_cnn.onnx
+2026-07-23 22:15:45,046 [INFO] recognizer: ONNX session ready. Input: ['batch', 1, 28, 28]
+2026-07-23 22:15:46,205 [INFO] AirWriting: Camera opened: index=0 backend=DSHOW
+2026-07-23 22:15:47,019 [INFO] AirWriting: Camera warm-up done after 2 attempt(s).
+2026-07-23 22:15:48,920 [INFO] AirWriting: Canvas/frame size set to 1280 x 720
+2026-07-23 22:15:51,659 [INFO] gesture: HandGestureDetector ready (Tasks API, max_hands=1, det=0.75, track=0.75)
+2026-07-23 22:15:51,660 [INFO] AirWriting: Main loop started. Press Q / ESC to quit.
+2026-07-23 22:16:31,929 [INFO] AirWriting: Canvas cleared.
+2026-07-23 22:16:36,291 [INFO] AirWriting: Canvas cleared.
+2026-07-23 22:16:40,658 [INFO] AirWriting: Canvas cleared.
+2026-07-23 22:33:32,675 [INFO] AirWriting: Canvas cleared.
+2026-07-23 22:33:35,143 [INFO] AirWriting: Canvas cleared.
+2026-07-24 18:36:00,510 [INFO] recognizer: Loading ONNX model from c:\Users\Ratnakar Patra\OneDrive\Desktop\Hand Air W.R\model\mnist_cnn.onnx
+2026-07-24 18:36:00,634 [INFO] recognizer: ONNX session ready. Input: ['batch', 1, 28, 28]
+2026-07-24 18:36:01,331 [INFO] AirWriting: Camera opened: index=0 backend=DSHOW
+2026-07-24 18:36:02,052 [INFO] AirWriting: Camera warm-up done after 1 attempt(s).
+2026-07-24 18:36:03,376 [INFO] AirWriting: Canvas/frame size set to 1280 x 720
+2026-07-24 18:36:03,535 [INFO] gesture: HandGestureDetector ready (Tasks API, max_hands=1, det=0.75, track=0.75)
+2026-07-24 18:36:03,536 [INFO] AirWriting: Main loop started. Press Q / ESC to quit.
+2026-07-24 18:36:10,247 [INFO] AirWriting: Canvas cleared.
+2026-07-24 18:36:12,390 [INFO] AirWriting: Canvas cleared.
+2026-07-24 18:36:26,918 [INFO] AirWriting: Canvas cleared.
+2026-07-24 18:36:29,069 [INFO] AirWriting: Canvas cleared.
